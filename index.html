@@ -720,7 +720,7 @@
                     <p class="text-muted small mb-0">Consultant Odoo | ERP Integrator | Software Engineer</p>
                 </div>
                 <div class="col-lg-6 text-center text-lg-end mt-3 mt-lg-0">
-                    <p class="text-muted small mb-0">&copy; 2026 Tous droits réservés</p>
+                    <p class="text-muted small mb-0">&copy; <span id="copyright-year"></span> Tous droits réservés</p>
                 </div>
             </div>
         </div>
@@ -729,6 +729,9 @@
     <!-- Scripts -->
     <script src="https://jsdelivr.net"></script>
     <script>
+        // Set copyright year
+        document.getElementById("copyright-year").textContent = new Date().getFullYear();
+
         document.querySelectorAll('a[href^="#"]').forEach(anchor => {
             anchor.addEventListener('click', function (e) {
                 e.preventDefault();
